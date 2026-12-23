@@ -2,7 +2,7 @@
 	"schemaVersion": 1,
 	"id": "voicechat_int16_fix",
 	"version": "1.0.0",
-	"name": "Voice Chat Int16 Fix",
+	"name": "Simple Voice Chat Int16 Fix",
 	"description": "Use core OpenAL int16 capture for Simple Voice Chat.",
 	"authors": ["Andrew Kloet"],
 	"contact": {"homepage": "https://github.com/amrfti/voicechat-int16-fix", "sources": "https://github.com/amrfti/voicechat-int16-fix"},
