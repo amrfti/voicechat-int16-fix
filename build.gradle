@@ -7,7 +7,7 @@ repositories {
 }
 dependencies {
 	compileOnly 'org.spongepowered:mixin:0.8.7'
-	compileOnly 'org.lwjgl:lwjgl-openal:3.3.3'
+	compileOnly 'org.lwjgl:lwjgl-openal:3.4.3'
 }
 jar {
 	archiveBaseName = 'voicechat-int16-fix'
