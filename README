@@ -1,0 +1,15 @@
+voicechat-int16-fix
+===
+
+Client-side mixin mod for Simple Voice Chat.
+https://github.com/henkelmax/simple-voice-chat
+
+Rationale:
+Some versions of LWJGL do not build OpenAL with float32 extensions.
+This results in Simple Voice Chat to be unable to open the microphone.
+This mod makes Simple Voice Chat use the core OpenAL capture...
+int16 (`AL_FORMAT_MONO16/STEREO16`) instead of float32 (`AL_EXT_FLOAT32`).
+
+Build:
+
+$ gradle build

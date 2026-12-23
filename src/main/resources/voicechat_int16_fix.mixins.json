@@ -1,0 +1,8 @@
+{
+	"required": false,
+	"minVersion": "0.8",
+	"package": "net.kloet.voicechatint16fix.mixin",
+	"compatibilityLevel": "JAVA_17",
+	"client": ["ALMicrophoneMixin"],
+	"injectors": {"defaultRequire": 0}
+}

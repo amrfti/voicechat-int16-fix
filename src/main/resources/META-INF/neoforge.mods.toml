@@ -1,0 +1,20 @@
+modLoader="javafml"
+loaderVersion="*"
+license="ISC"
+[[mods]]
+modId="voicechat_int16_fix"
+version="1.0.0"
+displayName="Voice Chat Int16 Fix"
+description='''Use core OpenAL int16 capture for Simple Voice Chat.'''
+authors="kloet.net"
+displayURL="https://github.com/amrfti/voicechat-int16-fix"
+logoFile="icon.png"
+[[mixins]]
+config="voicechat_int16_fix.mixins.json"
+[[dependencies.voicechat_int16_fix]]
+modId="voicechat"
+mandatory=true
+type="required"
+versionRange="*"
+ordering="AFTER"
+side="CLIENT"
