@@ -3,7 +3,7 @@ loaderVersion="*"
 license="ISC"
 [[mods]]
 modId="voicechat_int16_fix"
-version="1.0.0"
+version="1.0.1"
 displayName="Simple Voice Chat Int16 Fix"
 description='''Use core OpenAL int16 capture for Simple Voice Chat.'''
 authors="kloet.net"
